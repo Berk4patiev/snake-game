@@ -27,6 +27,7 @@ git clone https://github.com/Berk4patiev/snake-game.git
 cd snake-game
 python snake.py
 ```
+On Windows, if python isn't recognized, use py snake.py instead. On macOS and Linux, you may need python3 snake.py.
 
 ## What I Learned
 
