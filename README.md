@@ -24,7 +24,7 @@ A classic Snake game built with Python and tkinter, made for learning purposes.
 
 ```bash
 git clone https://github.com/Berk4patiev/snake-game.git
-cd snake-game
+cd snake
 python snake.py
 ```
 
